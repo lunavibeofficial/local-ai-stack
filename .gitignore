@@ -1,0 +1,37 @@
+# === SECRETS ===
+.env
+NOTES.md
+WORKPLAN.md
+*.key
+*.pem
+credentials/
+
+# === Python ===
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+
+# === Docker volumes/data ===
+docker/*/data/
+docker/*/volumes/
+
+# === RAG documents ===
+rag/data/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Logs ===
+*.log
+logs/
+
+# === Node (n8n/flowise) ===
+node_modules/
+
+# === IDE ===
+.vscode/
+.idea/
